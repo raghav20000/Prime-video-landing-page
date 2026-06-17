@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Video Clone</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#00050d;
+    color:#fff;
+}
+
+/* HEADER */
+
+header{
+    height:70px;
+    background:#0f171e;
+    padding:0 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+}
+
+nav,
+.nav-icons,
+.language{
+    display:flex;
+    align-items:center;
+}
+
+nav{
+    gap:35px;
+}
+
+.nav-icons{
+    gap:25px;
+}
+
+.language{
+    gap:8px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+}
+
+.join-btn{
+    background:#1a98ff;
+    color:#fff;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+}
+
+.hero-content,
+.hero-image{
+    flex:1;
+}
+
+.hero-content{
+    padding:80px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:56px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-content p{
+    max-width:600px;
+    font-size:21px;
+    line-height:1.5;
+    margin-bottom:35px;
+}
+
+.hero-content button{
+    width:max-content;
+    padding:16px 28px;
+    border:none;
+    border-radius:4px;
+    background:#fff;
+    color:#000;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.hero-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.subscriptions{
+    min-height:100vh;
+    padding:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:70px;
+}
+
+.subs-text{
+    flex:1;
+}
+
+.subs-text h2{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:35px;
+}
+
+.subs-text p{
+    max-width:650px;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.subs-grid{
+    flex:1;
+    max-width:720px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+}
+
+.box{
+    overflow:hidden;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.box img{
+    width:100%;
+    display:block;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,.45);
+}
+
+footer{
+    background:#1b1b1b;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.footer-links{
+    margin-bottom:15px;
+}
+
+.footer-links a{
+    color:#79b8ff;
+    text-decoration:none;
+    margin:0 12px;
+}
+
+footer p{
+    color:#999;
+}
+
+@media(max-width:992px){
+
+    header{
+        height:auto;
+        padding:20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero,
+    .subscriptions{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        padding:50px 30px;
+        align-items:center;
+    }
+
+    .hero-content h1,
+    .subs-text h2{
+        font-size:42px;
+    }
+
+    .subs-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+
+    .hero-content h1,
+    .subs-text h2{
+        font-size:32px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .subs-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">prime video</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Movies</a>
+        <a href="#">TV Shows</a>
+        <a href="#">Live TV</a>
+        <a href="#">Subscriptions</a>
+    </nav>
+
+    <div class="nav-icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <div class="language">
+            EN
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+
+        <i class="fa-solid fa-table-cells-large"></i>
+        <i class="fa-solid fa-circle-user"></i>
+
+        <button class="join-btn">Join Prime</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Prime Video</h1>
+
+        <p>
+            Join Prime to watch the latest movies,
+            TV shows and award-winning Amazon Originals.
+        </p>
+
+        <button>Sign in to join Prime</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP._SX1440_CR575,0,865,675_QL80_AC_FP_.jpg" alt="">
+    </div>
+</section>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Movie rentals on Prime Video</h1>
+
+        <p>
+            Early Access to new movies,
+            before digital subscription.
+        </p>
+
+        <button>Rent movies</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right.jpg" alt="">
+    </div>
+</section>
+
+<!-- SUBSCRIPTIONS -->
+
+<section class="subscriptions">
+
+    <div class="subs-text">
+        <h2>Your favorite subscriptions all in one place</h2>
+
+        <p>
+            Customers can subscribe to get access to a variety of premium
+            and specialty content, easily accessible within the Prime Video app.
+        </p>
+    </div>
+
+    <div class="subs-grid">
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_AppleTV._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Moviesphere._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Lionsgateplay._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_BBCPlayer._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Animetimes._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Manoramamax._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Chaupal._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_BBCPlayer._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+        <div class="box">
+            <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2021/Channels/MLP/2026/426x294_Lionsgateplay._AC_SX400_QL80_FP_.jpg" alt="">
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>prime video</h2>
+
+    <div class="footer-links">
+        <a href="#">Terms and Privacy Notice</a>
+        <a href="#">Send us feedback</a>
+        <a href="#">Help</a>
+    </div>
+
+    <p>© 1996-2026, Amazon.com, Inc. or its affiliates</p>
+</footer>
+
+</body>
+</html>
